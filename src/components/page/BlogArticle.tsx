@@ -80,6 +80,12 @@ export function BlogArticle({ guide }: { guide: Resource }) {
                     ))}
                   </p>
                 ))}
+                {section.diagram && (
+                  <figure className="mt-6">
+                    <BlogImage image={section.diagram} sizes="(min-width: 1024px) 62vw, 92vw" className="h-auto w-full rounded-xl" />
+                    <figcaption className="mt-2 text-sm text-ink/65">{section.diagram.caption}</figcaption>
+                  </figure>
+                )}
               </section>
             ))}
           </article>

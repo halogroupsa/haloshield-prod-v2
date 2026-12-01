@@ -18,6 +18,57 @@ export function guideImage(name: ImageName, alt: string): BlogImageData {
 
 export const waterproofingGuides: readonly Resource[] = [
   {
+    slug: "balcony-door-threshold-leak-dubai",
+    title: "Tracing a balcony leak around the door threshold",
+    description: "Trace a Dubai balcony door threshold leak by checking the door track, surface drainage and the floor-to-frame junction before planning repairs.",
+    service: "terrace-balcony-waterproofing-dubai",
+    publishedAt: "2026-11-30",
+    keywords: [
+      "balcony waterproofing Dubai",
+      "balcony door threshold leak",
+      "sliding door water ingress"
+    ],
+    image: guideImage("case-studies/dh-161-dubai-hills/04-coated-narrow-balcony", "Coated balcony floor between a glazed door and an exterior railing"),
+    imageCaption: "A narrow balcony after coating, shown beside its doorway.",
+    sections: [
+      {
+        heading: "Write down where the water first appeared",
+        body: [
+          "Water beside a balcony door can arrive through the track, reach the frame after pooling on the balcony, or pass at the floor-to-frame junction. The first wet spot and when it appeared help the inspector decide what to test. Take photos from inside or another safe position and tell building management if water reaches another unit."
+        ]
+      },
+      {
+        heading: "Follow three paths around the threshold",
+        body: [
+          "A is the door track and its drainage path. B is water collecting at the opening when the surface or outlet is slow to drain. C is the junction where the balcony waterproofing meets the frame or the wall beside it. Water can travel after it enters, so the stain alone does not establish the route.",
+          "For example, a dry track and water appearing at one lower corner point the survey towards the adjacent junction. Water visible in the track after wind-driven rain gives the door assembly more attention. Both observations are starting points for the technician."
+        ],
+        diagram: {
+          src: "/images/blog-diagrams/balcony-threshold-water-paths.webp",
+          srcSet: "/images/blog-diagrams/balcony-threshold-water-paths.webp 1200w",
+          width: 1200,
+          height: 325,
+          alt: "Three possible routes at a balcony threshold. A shows water in the door track. B shows water pooling at the threshold. C shows water at the floor-to-frame junction.",
+          caption: "Illustrative routes to discuss with the surveyor. The location of a stain alone cannot identify which path water took."
+        }
+      },
+      {
+        heading: "Ask which test answers which question",
+        body: [
+          "Ask the team what it will examine first, what each controlled test can distinguish, and who must approve access. Any water test should be planned by the appointed team with the building manager, taking account of neighbouring units. Ask for photos of the starting condition and a written explanation of what was reproduced.",
+          [
+            "If you are still assessing a purchase, ask ",
+            {
+              href: "https://haloinspection.ae/services/apartment",
+              label: "Halo Inspection’s apartment inspection team"
+            },
+            " to record what can be observed and what needs a specialist follow-up. For the repair scope, send the photos and incident dates to Halo Shield’s terrace and balcony waterproofing team."
+          ]
+        ]
+      }
+    ]
+  },
+  {
     slug: "flat-roof-drainage-checklist-before-waterproofing-dubai",
     title: "Flat roof drainage: what to check before selecting a waterproofing system",
     description: "Before pricing flat roof waterproofing in Dubai, map where water collects, how it reaches outlets and what needs to change around roof edges.",

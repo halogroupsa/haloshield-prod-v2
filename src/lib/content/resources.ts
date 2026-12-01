@@ -15,7 +15,11 @@ export type Resource = {
   publishedAt?: string;
   keywords?: readonly string[];
   relatedLinks?: readonly GuideLink[];
-  sections: readonly { heading: string; body: string | readonly GuideParagraph[] }[];
+  sections: readonly {
+    heading: string;
+    body: string | readonly GuideParagraph[];
+    diagram?: BlogImageData & { caption: string };
+  }[];
 };
 
 const illustrationCaption = "AI-generated illustration based on website photo references.";
